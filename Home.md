@@ -1,32 +1,37 @@
-# Presentation (portfólio)
+# Wiki — ibtriz/presentation (Portfolio)
 
-Este repositório contém meu site de apresentação/portfólio — um pitch rápido sobre quem eu sou, o que eu faço e onde encontrar meu trabalho.
+Este repositório é um portfólio/apresentação pessoal feito em **Angular** (TypeScript) com **SCSS** e **testes E2E com Cypress**.
 
-## Objetivo do site
-- Servir como **cartão de visitas** profissional
-- Centralizar links (projetos, redes, contato)
-- Apresentar um resumo: **Sobre mim**, **skills**, **experiências** e/ou **projetos**
+## Visão geral
+O site é composto por seções implementadas como componentes em `src/app/components/` e orquestradas pelo `AppComponent`.
 
-## Tecnologias
-- **TypeScript**
-- **SCSS**
-- **HTML**
+### Seções/componentes principais
+- **Hero** — `src/app/components/hero/hero.component.ts`
+- **Nav** — `src/app/components/nav/nav.component.ts`
+- **About** — `src/app/components/about/about.component.ts`
+- **Stack** — `src/app/components/stack/stack.component.ts`
+- **Certs** — `src/app/components/certs/certs.component.ts`
+- **Roadmap** — `src/app/components/roadmap/roadmap.component.ts`
+- **Contact** — `src/app/components/contact/contact.component.ts`
 
-## Estrutura (alto nível)
-- Conteúdo textual (seções do site): “Sobre”, “Skills”, “Projetos”, “Contato”, etc.
-- Estilos: SCSS (layout, tema, responsividade)
-- Código: TypeScript (comportamentos, interações, utilitários)
+## Onde mexer (guia rápido)
+- Estrutura geral do app: `src/app/app.component.ts`
+- HTML base: `src/index.html`
+- Bootstrap do Angular: `src/main.ts`
+- Estilos globais: `src/styles.scss`
 
-> Observação: a estrutura exata de pastas/arquivos pode mudar com o tempo. Veja a página **Estrutura do projeto** para o mapa atualizado.
+## Build gerado
+O conteúdo gerado pelo build está em `dist/portfolio/browser/` (HTML/CSS/JS empacotados).
+
+> Observação: a pasta `dist/` normalmente é artefato de build. Se você mantiver no repositório, esta Wiki serve como referência do que é “código fonte” (`src/`) e o que é “saída compilada” (`dist/`).
 
 ## Testes
-Este projeto possui testes E2E com **Cypress** para validar fluxos e comportamento do site (navegação, renderização de seções, responsividade e regressões básicas).
-
-- Visão geral e padrões: veja **Testes (Cypress)**
+Os testes E2E foram implementados com **Cypress**.
+Veja detalhes em: **[[Testes (Cypress)]]**.
 
 ## Páginas desta Wiki
-- **Estrutura do projeto**
-- **Conteúdo e seções do site**
-- **Estilos e tema (SCSS)**
-- **Testes (Cypress)**
-- **FAQ**
+- [[Estrutura do projeto]]
+- [[Componentes e seções]]
+- [[Estilos (SCSS)]]
+- [[Testes (Cypress)]]
+- [[FAQ]]
