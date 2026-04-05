@@ -26,10 +26,3 @@ O conteúdo gerado pelo build está em `dist/portfolio/browser/` (HTML/CSS/JS em
 ## Testes
 Os testes E2E foram implementados com **Cypress**.
 Veja detalhes em: **[[Testes (Cypress)]]**.
-
-## Páginas desta Wiki
-- [[Estrutura do projeto]]
-- [[Componentes e seções]]
-- [[Estilos (SCSS)]]
-- [[Testes (Cypress)]]
-- [[FAQ]]
