@@ -1,6 +1,0 @@
-- [[Home]]
-- [[Estrutura do projeto]]
-- [[Componentes e seções]]
-- [[Estilos (SCSS)]]
-- [[Testes (Cypress)]]
-- [[FAQ]]
