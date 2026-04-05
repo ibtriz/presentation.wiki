@@ -23,8 +23,6 @@ O site é composto por seções implementadas como componentes em `src/app/compo
 ## Build gerado
 O conteúdo gerado pelo build está em `dist/portfolio/browser/` (HTML/CSS/JS empacotados).
 
-> Observação: a pasta `dist/` normalmente é artefato de build. Se você mantiver no repositório, esta Wiki serve como referência do que é “código fonte” (`src/`) e o que é “saída compilada” (`dist/`).
-
 ## Testes
 Os testes E2E foram implementados com **Cypress**.
 Veja detalhes em: **[[Testes (Cypress)]]**.
